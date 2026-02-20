@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Josh | Portfolio</title>
+
+    <!-- ICONS AND FONTS IMPORT-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+     <!-- CSS & JS LINKS-->       
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="skills.css">
+    <link rel="stylesheet" href="project.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="about.css">
+    <script src="header.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+
+<body>
+    <header>
+        <a href="#" class="logo">Leidzz</a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Project</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+        <div class="bx bx-menu" id="menu-icon"></div>
+    </header>
+
+    <main>
+   <section class="home" id="home">
+
+  <div class="home-info-con">
+    <div class="img-con">
+      <img src="img/Josh.jpg" alt="Josh" class="img">
+    </div>
+
+    <div class="home-info">
+      <h4>
+        Building Systems Through Academic and Project-Based Development
+      </h4>
+      <p>
+        Motivated Information Technology student with a strong foundation in system analysis, design, and software development.
+        Experienced in building academic projects that integrate multiple technologies such as Java, VB.NET, MySQL, and other tools and programming languages to deliver practical solutions for business management,
+        education, and community-focused systems. Actively applying programming and database skills to create user-friendly applications that solve real-world problems and enhance efficiency.
+      </p>
+    </div>
+  </div>
+
+  <div class="at-glance-con">
+    <div class="at-glance-card">
+      <h5>At a Glance</h5>
+      <p><span class="highlight">Developer:</span> Josh Maravilla</p>
+      <p><span class="highlight">Based in:</span> Daet, Camarines Norte, Philippines</p>
+      <p><span class="highlight">Contact:</span> joshdanielamaravilla01@gmail.com</p>
+      <p><span class="highlight">Focus:</span> Web Apps · Systems · Academic Projects</p>
+      <p><span class="highlight">Current Weather:</span> <span id="temp">Loading...</span>°C</p>
+    </div>
+
+
+    <div class="g2">
+      <div class="at-glance-card">
+        <p>2 YEARS OF ACADEMIC & PROJECT-BASED DEVELOPMENT</p>
+        <p>8+ COMPLETED ACADEMIC, CLIENT & PERSONAL PROJECTS</p>
+      </div>
+      <div class="at-glance-card">
+       <a href="#projects" class="btn">View projects</a>
+       <a href="#about" class="btn">About</a>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+
+        <section id="skills">
+            <h2 class="section-title">Technical Expertise</h2>
+
+            <div class="skills-container">
+        
+                <div class="skill-card">
+                  <i class="devicon-java-plain colored"></i>
+                  <h3>Java</h3>
+                  <p>I usually reach for Java when I’m working on Android apps or projects that need strong structure. 
+                     It feels reliable, though sometimes verbose, but I like how it enforces discipline in my code.</p>
+                </div>
+
+                <div class="skill-card">
+                  <i class="devicon-csharp-plain colored"></i>
+                  <h3>C#</h3>
+                  <p>I’ve used C# mainly for Windows applications. It integrates smoothly with .NET,
+                      and I find it powerful when building desktop systems that need a polished, professional feel.</p>
+                </div>
+
+                <div class="skill-card">
+                  <i class="devicon-visualstudio-plain colored"></i>
+                  <h3>VB.NET</h3>
+                  <p>This is my go-to for quick business systems. I use it to design forms, reports, and navigation flows. 
+                     It’s straightforward, and I can rapidly prototype and refine management systems with it.</p>
+                </div>
+
+                <div class="skill-card">
+                  <i class="devicon-html5-plain colored"></i>
+                  <h3>HTML5</h3>
+                  <p>I treat HTML as the skeleton of my projects. It’s where I lay out the structure
+                    divs, headings, forms  before styling or adding interactivity.</p>
+                </div>
+
+                <div class="skill-card">
+                   <i class="devicon-css3-plain colored"></i>
+                   <h3>CSS3</h3>
+                   <p>CSS is where I bring life to the layout. I use it to control grids, spacing, colors, and responsiveness. 
+                      It’s how I make my projects look professional and user-friendly.</p>
+                </div>
+
+                <div class="skill-card">
+                   <i class="devicon-javascript-plain colored"></i>
+                   <h3>JavaScript</h3>
+                   <p>I rely on JS when I want my pages to feel dynamic — validating inputs, adding animations, or fetching data without refreshing.
+                       It’s the “movement” layer in my web apps.</p>
+                </div>
+            </div>
+    
+
+
+            <div class="div-db-title">
+              <h2 class="db-title">Databases</h2>
+            </div>
+
+           <div class="skills-container">
+                <div class="skill-card">
+                  <i class="devicon-mysql-plain colored"></i>
+                  <h3>MySQL</h3>
+                  <p>I use MySQL when I need structured, relational data.
+                     It’s perfect for business systems where tables and relationships matter like customers, services, and transactions.</p>
+                </div>
+
+                <div class="skill-card">
+                  <i class="devicon-mongodb-plain colored"></i>
+                  <h3>MongoDB</h3>
+                  <p>I’ve explored MongoDB for projects that need flexibility. I like how it stores data in JSON-like documents, 
+                    which makes it easier when the structure isn’t fixed.</p>
+                </div>
+
+                <div class="skill-card">
+                  <i class="devicon-firebase-plain colored"></i>
+                  <h3>Firebase</h3>
+                  <p>Firebase is my shortcut for real-time apps. I’ve used it for authentication and quick deployment, 
+                   especially when I don’t want to manage servers myself.</p>
+                </div>
+            </div>   
+
+            <div class="div-tools-title">
+               <h2 class="tools-title">Tools & Technologies</h2>
+            </div>
+
+         <div class="tools-tech-con">
+
+            <div class="tools-tech-one">
+               <div class="tools-tech-info">
+                  <h3>Development Environments & Editors</h3>
+                  <ul>
+                    <li><i class="fas fa-code"></i>Visual Studio Code: For C#, VB.NET, and web projects</li>
+                    <li><i class="fas fa-mobile-alt"></i> Android Studio: For Java-based Android development</li>
+                    <li><i class="fas fa-coffee"></i> NetBeans / Intellij: For Java projects</li>
+                  </ul>
+               </div>
+
+               <div class="tools-tech-info">
+                  <h3>Workflow & Collaboration</h3>
+                    <ul>
+                      <li><i class="fas fa-code-branch"></i> Git & GitHub: Version control and project collaboration</li>
+                      <li><i class="fas fa-paper-plane"></i> Postman: Testing APIs when working with web backends</li>
+                   </ul>
+              </div>
+            </div>
+
+            <div class="tools-tech-two">
+                <div class="tools-tech-info" id="tools-tech-info-two">
+                  <h3>UX/UI & Design</h3>
+                  <ul>
+                    <li><i class="fas fa-pencil-ruler"></i> Figma: Designing and prototyping interfaces</li>
+                  </ul>
+                </div>
+
+                <div class="tools-tech-info" id="tools-tech-info-ttwo">
+                  <h3>Data & Visualization</h3>
+                  <ul>
+                    <li><i class="fas fa-chart-line"></i> ScottPlot (for .NET): Dynamic charts in VB.NET</li>
+                    <li><i class="fas fa-file-csv"></i>CSV automation with Python: Generating synthetic datasets and testing</li>
+                  </ul>
+                </div>
+            </div>
+
+            <div class="tools-tech-three">
+               <div class="tools-tech-info">
+                  <h3>Deployment & Hosting</h3>
+                   <ul>
+                     <li><i class="fas fa-server"></i> XAMPP / WAMP: Local PHP/MySQL development</li>
+                     <li><i class="fas fa-cloud"></i> Firebase Hosting: Quick deployment of web apps</li>
+                   </ul>
+               </div>
+            </div>
+
+         </div>
+
+        </section>
+
+
+
+        <section id="projects">
+              <div class="project-title"> 
+                <h2>Projects & Commissions</h2>
+              </div>
+            <div class="project-container">
+        
+
+               <div class="project-card">
+                  <div class="project-img">
+                     <img src="img/groundwater.jpg">
+                     <img src="img/gwaterchart.jpg">
+                  </div>
+
+                  <div class="project-info">
+                     <h3>Ground Water Resort Management System</h3>
+                     <p>
+                       A full-featured application designed to support the operations of a resort business by managing reservations, customer records, 
+                       and service offerings. The system streamlines workflows by combining a VB.NET front-end with a MySQL database for reliable data storage and retrieval. 
+                       Core functionalities include booking management, customer information tracking, and service scheduling. <br>
+                       <br>
+                       This project was developed during my coursework, applying Java, HTML, and CSS to extend usability across different platforms and provide 
+                       a responsive, user-friendly interface. The integration of multiple technologies demonstrates practical skills in database-driven applications, 
+                       web design, and cross-platform development.
+
+                     </p>
+                
+                     <div class="lang-use">
+                        <span>Tech Stack:</span>
+                        <i class="devicon-mysql-plain colored"></i>
+                        <i class="devicon-visualstudio-plain colored"></i>
+                        <i class="devicon-javascript-plain colored"></i>
+                        <i class="devicon-html5-plain colored"></i>
+                        <i class="devicon-css3-plain colored"></i>
+                     </div>
+                
+                     <a href="https://drive.google.com/drive/folders/1ZevXOvqt859noOp6zhoLsBgwfOQlGg8n?usp=sharing" class="btn">View Project Details</a>
+                  </div> 
+               </div>
+
+
+                <div class="project-card">
+                  <div class="project-img">
+                     <img src="img/laundry.png">
+                  </div>
+
+                  <div class="project-info">
+                     <h3>Laundry Shop Management System</h3>
+                     <p>
+                      A practical application designed to automate and streamline the daily operations of a laundry business. 
+                      The system manages customer records, service transactions, and payment tracking, ensuring efficiency and accuracy in handling multiple orders. 
+                      Built with C# and VB.NET for the front-end interface, it leverages a MySQL database for secure and reliable data storage. <br>
+                      <br>
+                      This project demonstrates the integration of desktop application development with database management, 
+                      providing features such as customer registration, service selection, billing, and reporting. 
+                      It reflects applied skills in object-oriented programming, database connectivity, and user interface design, 
+                      developed during coursework to address real-world business needs.
+                     </p>
+                
+                     <div class="lang-use">
+                        <span>Tech Stack:</span>
+                        <i class="devicon-mysql-plain colored"></i>
+                        <i class="devicon-visualstudio-plain colored"></i>
+                        <i class="devicon-csharp-plain colored"></i>
+                     </div>
+                
+                     <a href="https://drive.google.com/drive/folders/1ZevXOvqt859noOp6zhoLsBgwfOQlGg8n?usp=sharing" class="btn">View Project Details</a>
+                  </div> 
+               </div>
+
+
+               <div class="project-card">
+                  <div class="project-img">
+                     <img src="img/eco1.png">
+                     <img src="img/eco2.png">
+                     <img src="img/eco3.png">
+                  </div>
+
+                  <div class="project-info">
+                     <h3>Eco-Hub: Environmental Awareness Website</h3>
+                     <p>
+                     A web-based application designed to promote sustainability and streamline eco-friendly initiatives.
+                    The system manages resources, user engagement, and activity tracking to support environmental awareness and community participation. 
+                    Built with a MySQL database for structured data storage, the project integrates HTML, CSS, and JavaScript to deliver a responsive 
+                    and interactive user interface. <br>
+                    <br>
+                    Developed during coursework, this project demonstrates practical skills in front-end design, database connectivity, and dynamic web functionality. 
+                    The Eco Hub showcases how technology can be applied to environmental advocacy, combining usability with meaningful impact.
+
+                     </p>
+                
+                     <div class="lang-use">
+                        <span>Tech Stack:</span>
+                        <i class="devicon-mysql-plain colored"></i>
+                        <i class="devicon-javascript-plain colored"></i>
+                        <i class="devicon-html5-plain colored"></i>
+                        <i class="devicon-css3-plain colored"></i>
+                     </div>
+                
+                     <a href="https://drive.google.com/drive/folders/1cKohcabZj1HvymxXT_ig2hDyS1qJR3Lg?usp=sharing" class="btn">View Project Details</a>
+                  </div> 
+               </div>
+
+
+               <div class="project-card">
+                  <div class="project-img">
+                     <img src="img/transport.jpg" alt="NavMate System">
+                  </div>
+
+                  <div class="project-info">
+                     <h3>NavMate: Transport Management System</h3>
+                     <p>
+                       A comprehensive solution designed to streamline fleet operations and logistics. 
+                       The system efficiently manages real-time data tracking and resource allocation,
+                       ensuring smooth coordination across vehicles and assets. This project was developed
+                       as part of my Application Development course during my first semester, where I applied core programming and 
+                       system design concepts to build a practical tool. It was implemented using Java as the primary programming language, 
+                       with Firebase Authentication integrated to provide secure user access and account management.
+
+                     </p>
+                
+                     <div class="lang-use">
+                        <span>Tech Stack:</span>
+                        <i class="devicon-java-plain colored"></i>
+                        <i class="devicon-firebase-plain colored"></i>
+                     </div>
+                
+                     <a href="https://drive.google.com/drive/folders/1McYtuOXsROHc2z2TW6bpzYHL-dp2iK4C?usp=drive_link" class="btn">View Project Details</a>
+                  </div> 
+               </div>
+
+
+               <div class="project-card">
+                  <div class="project-img">
+                     <img src="img/files1.png">
+                     <img src="img/files3.png">
+                  </div>
+
+                  <div class="project-info">
+                     <h3>File System</h3>
+                     <p>
+                     A desktop-based project developed using Java, designed to manage and organize files efficiently. 
+                     The system provides core functionalities such as creating, reading, updating, and deleting files, 
+                     along with directory navigation and structured storage. It demonstrates practical application of 
+                     object-oriented programming concepts and highlights how Java can be used to interact with the file system for real-world tasks. <br>
+                     <br>
+                     This project was completed during coursework, showcasing skills in Java I/O (Input/Output), exception handling, and user interface design. 
+                     It reflects your ability to build foundational utilities that support productivity and resource management.
+
+
+                     </p>
+                
+                     <div class="lang-use">
+                        <span>Tech Stack:</span>
+                         <i class="devicon-java-plain colored"></i>
+                     </div>
+                
+                     <a href="https://drive.google.com/drive/folders/1sCOXUjl-prB8wcjWiK508vAnLbeaBfrL?usp=sharing" class="btn">View Project Details</a>
+                  </div> 
+               </div>
+
+
+               <div class="project-card">
+                  <div class="project-img">
+                     <img src="img/sias2.png">
+                     <img src="img/sias1.png">
+                  </div>
+
+                  <div class="project-info">
+                     <h3>CNSC – Java-based SIAS Project</h3>
+                     <p>
+                       A Java-based application developed to manage student records and academic information for Camarines Norte State College. 
+                       The system provides functionalities such as student registration, grade encoding, and record retrieval, ensuring efficient handling of academic data.
+                       Built using Java with File I/O operations, the project stores and processes information through structured text files, 
+                       demonstrating practical skills in data management without relying on external databases. <br>
+                       <br>
+                       This project highlights applied knowledge in object-oriented programming, file handling, and system design, 
+                       developed during coursework to address real-world academic management needs. 
+                       It reflects the ability to build foundational systems that support institutional workflows while reinforcing core programming concepts.
+                     </p>
+                
+                     <div class="lang-use">
+                        <span>Tech Stack:</span>
+                         <i class="devicon-java-plain colored"></i>
+                     </div>
+                
+                     <a href="https://drive.google.com/drive/folders/12OEUgtVNJeyG5cz892283EtrJvgc05uU?usp=sharing" class="btn">View Project Details</a>
+                  </div> 
+               </div>
+
+               <div class="project-card">
+                  <div class="project-img">
+                     <img src="img/stud1.png">
+                     <img src="img/stud2.png">
+                   
+                  </div>
+
+                  <div class="project-info">
+                     <h3>Student Management System</h3>
+                     <p>
+                       A Java-based application developed to manage student records and academic information for Camarines Norte State College. 
+                       The system provides functionalities such as student registration, grade encoding, and record retrieval, ensuring efficient handling of academic data.
+                       Built using Java with File I/O operations, the project stores and processes information through structured text files, 
+                       demonstrating practical skills in data management without relying on external databases. <br>
+                       <br>
+                       This project highlights applied knowledge in object-oriented programming, file handling, and system design, 
+                       developed during coursework to address real-world academic management needs. 
+                       It reflects the ability to build foundational systems that support institutional workflows while reinforcing core programming concepts.
+                     </p>
+                
+                     <div class="lang-use">
+                        <span>Tech Stack:</span>
+                         <i class="devicon-java-plain colored"></i>
+                     </div>
+                
+                     <a href="https://drive.google.com/drive/folders/1-PN1mkVX0AYyYo3BRCyObAQtyqfKLrJe?usp=sharing" class="btn">View Project Details</a>
+                  </div> 
+               </div>
+
+
+
+                <div class="project-card">
+                  <div class="project-img">
+                     <img src="img/barbers.jpg">
+                     <img src="img/barbers1.png">
+                   
+                  </div>
+
+                  <div class="project-info">
+                     <h3>James Barbershop Inventory & Management System</h3>
+                     <p>
+                       A business management application designed to streamline the daily operations of a barbershop. 
+                       The system integrates customer management, service scheduling, and inventory tracking to ensure smooth workflows and accurate record-keeping.
+                        Built with a VB.NET front-end connected to a MySQL database, it provides reliable storage and retrieval of customer and product data. <br>
+                        <br>
+                        To enhance usability, the project also incorporates HTML, CSS, and JavaScript for a responsive web interface,
+                         allowing staff to manage bookings and inventory through an accessible dashboard. This combination of desktop 
+                         and web technologies demonstrates applied skills in database-driven development, user interface design, and real-world business 
+                         system implementation.
+
+                     </p>
+                
+                     <div class="lang-use">
+                        <span>Tech Stack:</span>
+                        <i class="devicon-mysql-plain colored"></i>
+                        <i class="devicon-visualstudio-plain colored"></i>
+                        <i class="devicon-javascript-plain colored"></i>
+                        <i class="devicon-html5-plain colored"></i>
+                        <i class="devicon-css3-plain colored"></i>
+                     </div>
+                
+                     <a href="https://drive.google.com/drive/folders/1Dv-zyM8ffZxxWV6NfoqIN3UDnW620WEF?usp=sharing" class="btn">View Project Details</a>
+                  </div> 
+               </div>
+
+                <div class="project-card">
+                  <div class="project-img">
+            
+                   
+                  </div>
+
+                  <div class="project-info">
+                     <h3>ALL PROJECTS & GITHUB REPOSITORY BELOW</h3>
+                     <p>
+                    Across my academic journey, I have developed a diverse set of systems and applications that address real-world needs in business, education, and community settings. 
+                    My projects range from management systems (for barbershops, laundry shops, resorts, and student records) to specialized solutions (fleet operations, eco hub initiatives, 
+                    and file handling utilities). These works showcase my ability to integrate multiple technologies to build reliable, user-friendly, and database-driven applications. 
+                    Collectively, they highlight my strengths in object-oriented programming, database connectivity, UI/UX design, and system deployment, reflecting both technical 
+                    growth and practical impact from my first semester onward.
+                     </p>
+                
+                     <div class="lang-use-all">
+                        <div class="all-one">
+                           <span>Tech Stack:</span>
+                        </div>
+                        <div class="all=two">
+                           <i class="devicon-mysql-plain colored"></i>
+                           <i class="devicon-visualstudio-plain colored"></i>
+                           <i class="devicon-javascript-plain colored"></i>
+                           <i class="devicon-html5-plain colored"></i>
+                           <i class="devicon-css3-plain colored"></i>
+                           <i class="devicon-csharp-plain colored"></i>
+                           <i class="devicon-mongodb-plain colored"></i>
+                           <i class="devicon-java-plain colored"></i>
+                           <i class="devicon-firebase-plain colored"></i>
+                        </div>
+                     </div>
+                
+                     <a href="https://drive.google.com/drive/folders/1pXJjcfEAsxocv1PgN6muj4SyQxZjqEnY?usp=sharing" class="btn">View All Projects</a>
+                  </div> 
+               </div>
+            </div>
+                   <div id="github-projects" class="project-container"></div>
+        </section>
+
+
+        <section id="contact">
+           <div class="contact-container">
+                <div class="contact-info">
+                        <h5>Let's Build Your Competitive Edge</h5>
+                        <p>I use programming tools to turn ideas into efficient, user‑friendly systems. <br>
+                        Reach me by email or LinkedIn—I reply within 24 hours.</p>
+                </div>
+                <div class="info-con">
+                    <div class="info-con-info">
+                        <p>Email <br>
+                         joshdanielamaravilla01@gmail.com</p>
+                    </div>
+                    <div class="info-con-info">
+                        <p>LinkedIn<br>
+                         <a href="#">Open profile</a></p>
+                    </div>
+                    <div class="info-con-info">
+                        <p>Github<br>
+                         <a href="#">View repository</a></p>
+                    </div>
+                </div>
+                <div class="info-con-one">
+                    <h5>Starting a Project?</h5>
+                    <p>Please Include This details in your message to help me understand your needs:</p>
+                    <ul>
+                        <li>The problem you want to solve</li>
+                        <li>Your timeline and budget goals</li>
+                        <li>Any existing systems or tools to integrate</li>
+                        <li>The outcomes or success metrics you expect</li>
+                    </ul>
+                </div>
+           </div>
+
+            <h2 class="project-title">Get In Touch</h2>
+            <div class="contact-container1">
+              <form id="contact-form1">
+                  <input type="text" name="name" id="user_name" placeholder="Your Name" required>
+    
+                  <input type="email" name="email" id="user_email" placeholder="Your Email" required>
+    
+                  <textarea name="message" id="message" placeholder="Your Message" required></textarea>
+    
+                  <button type="submit" class="btn" id="send-btn">Send Message</button>
+              </form>
+                 <p id="form-status"></p>
+            </div>
+        </section>
+
+
+
+
+        <section id="about">
+            <div class="about-container">
+                <div class="about-me">
+                    <h5>About Me</h5>
+                </div>
+                <div class="about-info">
+                    <p>
+                        I’m Josh Maravilla, an Information Technology student from Daet, Camarines Norte, Philippines. 
+                        My background is rooted in academic and project‑based development, where I’ve built systems 
+                        that integrate multiple technologies to solve real‑world problems. <br>
+                        <br>
+                        I chose IT because it is an emerging field, and I want to stay competitive in developing modern, 
+                        high‑performance solutions. My career goal is to become a systems developer who designs reliable, efficient, 
+                        and user‑friendly applications for businesses and communities. <br>
+                        <br>
+                        My areas of interest include web applications, database management, and business systems that enhance productivity and user experience. 
+                        You can connect with me on LinkedIn to explore my projects and collaborations.
+                    </p>
+                </div>
+                 <div class="about-me">
+                    <h5>Award & Certificate</h5>
+                </div>
+                <div class="cert">
+                    <div class="cert1">
+                        <img src="img/cert1.jpg" alt="" onclick="openLightbox(this.src)">
+                        <p>Certificate earned during the DICT Webinar</p>
+                    </div>
+                    <div class="certs">
+                        <img src="img/cert2.jpg" alt="" onclick="openLightbox(this.src)">
+                        <p>Awarded Champoin At The Design Expo 2025</p>
+                    </div>   
+                </div>
+                <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+                  <img id="lightbox-img" src="" alt="">
+                </div>
+            </div>
+
+        </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-left">
+            <h2 class="logo">Josh Maravilla<span>.</span></h2>
+            <p class="copyright">© 2026 All rights reserved.</p>
+            <p class="built-with">Built with HTML5 + CSS3 + JavaScript.</p>
+        </div>
+
+        <div class="footer-right">
+            <ul class="footer-links">
+                <li><a href="https://github.com/Leidzz" target="_blank">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/josh-maravilla-9568953ab/" target="_blank">LinkedIn</a></li>
+                <li><a href="https://mail.google.com/mail/u/0/?hl=en-GB#inbox">Gmail</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+  
+</body>
+
+</html>
